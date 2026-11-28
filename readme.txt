@@ -18,6 +18,8 @@ Codexa Blocks is a collection of customizable Gutenberg blocks that bring layout
 
 The blocks are designed to work together and to feel like part of your site. They start from your theme's colors, font sizes and styles, so every page has a consistent foundation you can make your own.
 
+Full documentation and setup guide: [https://codexalogic.com/documentation/getting-started-with-codexa-blocks/](https://codexalogic.com/documentation/getting-started-with-codexa-blocks/)
+
 = Everything you need to bring your pages to life =
 
 * **Flexible layouts.** Drag column edges to resize them, choose how columns stack on tablet and mobile, and add backgrounds, looping video and shape dividers.
@@ -71,13 +73,28 @@ Set the five colors every block starts with under **Codexa Blocks > Colors**, wi
 = Fast and private =
 
 * Front-end scripts load only on pages with a block that needs them. Background videos download only when they scroll into view, and never on phones.
-* No external requests and no tracking. The only setting stored is your site's default colors, which are removed when you delete the plugin.
+* No external requests and no tracking. The only settings stored are your site's default colors and lightbox backdrop, which are removed when you delete the plugin.
+
+= Examples =
+
+* Business website: [https://nexus.uptownthemes.com](https://nexus.uptownthemes.com)
+* Nonprofit website: [https://charity.uptownthemes.com](https://charity.uptownthemes.com)
 
 = Codexa Blocks Pro =
 
 Codexa Blocks Pro adds category filters and Load more for galleries, filters for post grids, your own SVG icons, any post type in the Posts block with Load more and infinite scroll, custom shadows, and more shape dividers with a gentle drift. Every block above is free and stays free.
 
 [Documentation](https://codexalogic.com/documentation/) | [Support forum](https://wordpress.org/support/plugin/codexa-blocks/) | [Source code on GitHub](https://github.com/CodexaLogic/codexa-blocks)
+
+== Screenshots ==
+
+1. Drag to resize columns and fine-tune their widths in the block editor.
+2. Use theme color presets to style a two-column introduction.
+3. Arrange services in three columns with aligned images, descriptions, and links.
+4. Display recent posts in a three-column grid with featured images and excerpts.
+5. Organize a design process into tabs and style the selected tab.
+6. Let visitors expand individual questions in a garden consultation FAQ.
+7. Show studio milestones with the Count Up block and preview the animation in the editor.
 
 == Installation ==
 
@@ -111,6 +128,10 @@ Yes. Accordions use the browser's own disclosure element, tabs follow the WAI-AR
 = What happens to my content if I deactivate the plugin? =
 
 Your content stays in your posts. While the plugin is off, the text and images inside rows, tabs and accordions still show, without their layout, and buttons, counters and Advanced Text blocks don't show. Reactivate the plugin and everything comes back as it was.
+
+= What happens when I delete the plugin? =
+
+Deleting the plugin removes its two settings, your default block colors and the lightbox backdrop. Your posts and pages keep their content, which shows as it does when the plugin is deactivated.
 
 = Does the Posts block show drafts or private posts? =
 
